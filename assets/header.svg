@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Jyot — Developer profile</title>
+  <desc id="desc">A dark abstract gradient banner with the name Jyot and a developer tagline.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090f"/>
+      <stop offset="0.55" stop-color="#17132b"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="22%" r="65%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a78bfa" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glow)"/>
+  <g fill="none" stroke="#c4b5fd" stroke-opacity=".12">
+    <circle cx="1010" cy="80" r="150"/><circle cx="1010" cy="80" r="112"/>
+    <circle cx="1010" cy="80" r="74"/><path d="M780 0L1200 340M900 0L1200 250"/>
+  </g>
+  <path d="M70 263H1130" stroke="url(#line)" stroke-width="1.5"/>
+  <text x="82" y="82" fill="#c4b5fd" font-family="monospace" font-size="16" letter-spacing="5">HELLO, WORLD — I'M</text>
+  <text x="78" y="184" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" letter-spacing="-3">JYOT<span fill="#a78bfa">.</span></text>
+  <text x="84" y="225" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Developer · Learner · Problem solver</text>
+  <text x="84" y="296" fill="#94a3b8" font-family="monospace" font-size="13" letter-spacing="2">CURIOUS BY NATURE. BUILT THROUGH PRACTICE.</text>
+  <g fill="#a78bfa"><circle cx="1090" cy="276" r="3"/><circle cx="1110" cy="276" r="3"/><circle cx="1130" cy="276" r="3"/></g>
+</svg>
